@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "949633980360",
+    "project_id": "bmi-calculator-3a7f4",
+    "storage_bucket": "bmi-calculator-3a7f4.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:949633980360:android:1af4c8506e437fab1ed2fd",
+        "android_client_info": {
+          "package_name": "com.example.bmicalculator"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzeNKZdAUGe_3f7E8e9ATNrsFVhH00laM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
